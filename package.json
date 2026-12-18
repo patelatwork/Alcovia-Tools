@@ -1,0 +1,12 @@
+{
+  "name": "alcovia-assistant-tools",
+  "version": "1.0.0",
+  "description": "Tool layer for the Alcovia AI assistant: eight permission-checked tools over HTTP.",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  }
+}
